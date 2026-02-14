@@ -1,14 +1,8 @@
-import { Metadata } from "next";
-import styles from "./page.module.css";
-import WorkItem from "@/app/works/_components/WorkItem";
+import { createFileRoute } from "@tanstack/react-router";
+import WorkItem from "@/components/WorkItem";
 import PageTitle from "@/components/parts/PageTitle";
-
-export type Work = {
-  title: string;
-  imageSrc: string;
-  description: string;
-  source: string;
-};
+import type { Work } from "@/types/work";
+import styles from "./works.module.css";
 
 const workList: Work[] = [
   {
@@ -40,12 +34,17 @@ const workList: Work[] = [
   },
 ];
 
-export const metadata: Metadata = {
-  title: "Works",
-  description: "s4kr4の制作物一覧です。",
-};
+export const Route = createFileRoute("/works")({
+  head: () => ({
+    meta: [
+      { title: "Works" },
+      { name: "description", content: "s4kr4の制作物一覧です。" },
+    ],
+  }),
+  component: Works,
+});
 
-export default function Works() {
+function Works() {
   return (
     <div className={styles.container}>
       <PageTitle>Works</PageTitle>
