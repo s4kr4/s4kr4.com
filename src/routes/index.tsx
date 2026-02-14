@@ -1,8 +1,13 @@
+import { createFileRoute } from "@tanstack/react-router";
 import SocialLinks from "@/components/SocialLinks";
 import Profile from "@/components/Profile";
-import styles from "./page.module.css";
+import styles from "./index.module.css";
 
-export default function Home() {
+export const Route = createFileRoute("/")({
+  component: Home,
+});
+
+function Home() {
   return (
     <div className={styles.container}>
       <SocialLinks />

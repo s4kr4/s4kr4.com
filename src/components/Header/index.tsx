@@ -1,33 +1,31 @@
 import React from "react";
-import Link from "next/link";
-import Image from "next/image";
+import { Link } from "@tanstack/react-router";
 import styles from "./Header.module.css";
 
 function Header() {
   return (
     <header className={styles.header}>
-      <Image
+      <img
         src="/images/icon-white-250.png"
         alt="s4kr4 logo"
         width={80}
         height={80}
-        priority
       />
       <h1 className={styles.title}>s4kr4</h1>
       <nav className={styles.nav}>
-        <Link href="/" className={styles.navLink}>
+        <Link to="/" className={styles.navLink}>
           Home
         </Link>
         <span className={styles.separator}>|</span>
-        <Link href="/about" className={styles.navLink}>
+        <Link to="/about" className={styles.navLink}>
           About
         </Link>
         <span className={styles.separator}>|</span>
-        <Link href="/skills" className={styles.navLink}>
+        <Link to="/skills" className={styles.navLink}>
           Skills
         </Link>
         <span className={styles.separator}>|</span>
-        <Link href="/works" className={styles.navLink}>
+        <Link to="/works" className={styles.navLink}>
           Works
         </Link>
       </nav>

@@ -1,4 +1,4 @@
-import { Work } from "@/app/works/page";
+import type { Work } from "@/types/work";
 import {
   Card,
   CardContent,
@@ -7,8 +7,6 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import Image from "next/image";
-import Link from "next/link";
 import styles from "./WorkItem.module.css";
 
 type WorkItemProps = {
@@ -24,19 +22,17 @@ function WorkItem({ work }: WorkItemProps) {
         <CardTitle className={styles.title}>{title}</CardTitle>
       </CardHeader>
       <CardContent>
-        <Image
+        <img
           src={imageSrc}
           alt={title}
-          layout="responsive"
-          width={16}
-          height={9}
+          style={{ width: "100%", height: "auto" }}
         />
         <CardDescription>{description}</CardDescription>
       </CardContent>
       <CardFooter>
-        <Link href={source} target="_blank" rel="noopener noreferrer">
+        <a href={source} target="_blank" rel="noopener noreferrer">
           リポジトリ
-        </Link>
+        </a>
       </CardFooter>
     </Card>
   );

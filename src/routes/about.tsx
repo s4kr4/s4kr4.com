@@ -1,19 +1,22 @@
-import { Metadata } from "next";
-import styles from "./page.module.css";
+import { createFileRoute } from "@tanstack/react-router";
 import PageTitle from "@/components/parts/PageTitle";
 import P from "@/components/parts/P";
+import styles from "./about.module.css";
 
-export const metadata: Metadata = {
-  title: "About",
-};
+export const Route = createFileRoute("/about")({
+  head: () => ({
+    meta: [{ title: "About" }],
+  }),
+  component: About,
+});
 
-export default function About() {
+function About() {
   return (
     <div className={styles.container}>
       <PageTitle>About</PageTitle>
       <div className={styles.content}>
         <P>
-          滋賀県出身のエンジニアです。大学生のサークル活動でゲームを制作したことをきっかけにIT業界へ興味を持ち、エンジニアとして就職しました。フルスタックなWeb開発、React
+          滋賀県出身のエンジニアです。大学のサークル活動でゲームを制作したことをきっかけにIT業界へ興味を持ち、エンジニアとして就職しました。フルスタックなWeb開発、React
           Nativeを活用したモバイルアプリ開発等に従事しています。
         </P>
         <P>

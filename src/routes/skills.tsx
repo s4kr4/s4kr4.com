@@ -1,12 +1,15 @@
-import { Metadata } from "next";
-import styles from "./page.module.css";
+import { createFileRoute } from "@tanstack/react-router";
 import PageTitle from "@/components/parts/PageTitle";
+import styles from "./skills.module.css";
 
-export const metadata: Metadata = {
-  title: "Skills",
-};
+export const Route = createFileRoute("/skills")({
+  head: () => ({
+    meta: [{ title: "Skills" }],
+  }),
+  component: Skills,
+});
 
-export default function Skills() {
+function Skills() {
   return (
     <div className={styles.container}>
       <PageTitle>Skills</PageTitle>
