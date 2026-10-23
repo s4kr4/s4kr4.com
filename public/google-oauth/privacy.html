@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Lab WebのGoogleカレンダー連携で扱うデータ、利用目的、保存と削除について。"
+    />
+    <title>プライバシーポリシー — Lab Web</title>
+    <link rel="stylesheet" href="/google-oauth/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">本文へ移動</a>
+    <header>
+      <a class="brand" href="/google-oauth/index.html">Lab Web</a>
+      <nav aria-label="ページ一覧">
+        <a href="/google-oauth/index.html">アプリについて</a>
+        <a href="/google-oauth/privacy.html" aria-current="page"
+          >プライバシーポリシー</a
+        >
+        <a href="/google-oauth/terms.html">利用規約</a>
+      </nav>
+    </header>
+    <main id="main">
+      <p class="eyebrow">Googleカレンダー連携</p>
+      <h1>プライバシーポリシー</h1>
+      <p>
+        このポリシーは、個人用ダッシュボード「Lab
+        Web」のGoogleカレンダー連携におけるデータの取り扱いを説明します。運用者は、利用者に案内されたLab
+        Webの設置・管理者です。
+      </p>
+      <section aria-labelledby="data">
+        <h2 id="data">取得するデータと利用目的</h2>
+        <ul>
+          <li>
+            <strong>カレンダー一覧・識別情報：</strong
+            >カレンダーの名前、IDなどを取得し、表示対象を選択するために使います。IDにはメールアドレスが含まれる場合があります。
+          </li>
+          <li>
+            <strong>予定情報：</strong
+            >選択されたカレンダーの予定を取得し、タイトル、開始・終了日時、終日かどうか、場所、タイムゾーンなどを予定欄に表示します。
+          </li>
+          <li>
+            <strong>認可情報：</strong
+            >Googleが発行するアクセストークン・更新用トークンを、利用者の許可したデータの取得と連携の継続に使います。GoogleアカウントのパスワードをLab
+            Webが受け取ることはありません。
+          </li>
+          <li>
+            <strong>利用者との対応・設定：</strong>Lab
+            Webのログイン利用者とGoogle連携を対応づけ、本人が選んだカレンダーIDを保存します。
+          </li>
+        </ul>
+      </section>
+      <section aria-labelledby="storage">
+        <h2 id="storage">保存と保護</h2>
+        <p>
+          更新用トークンは暗号化し、カレンダーIDなどの設定とともに、運用者が管理するLab
+          Webサーバーに保存します。連携情報と表示対象はLab
+          Webのログイン利用者ごとに管理します。
+        </p>
+        <p>
+          カレンダー一覧と予定は取得・表示のためにサーバーとブラウザーのメモリで扱い、この連携機能では予定本文をデータベースやファイルに継続保存しません。アクセストークンもサーバーのメモリで扱います。
+        </p>
+        <p>
+          更新用トークンと選択設定は、連携を継続する間保持します。保存された連携情報が失効した場合は削除されることがあります。運用者が別途作成したバックアップの保管・削除は運用者が管理します。
+        </p>
+      </section>
+      <section aria-labelledby="sharing">
+        <h2 id="sharing">データの共有と利用範囲</h2>
+        <p>
+          Googleとの認可処理およびGoogle Calendar
+          APIへのアクセスに必要な通信を行います。取得したGoogleユーザーデータを、広告、販売、AIモデルの学習に利用する機能や、これらの目的で第三者へ送信する機能はありません。
+        </p>
+        <p>
+          Lab WebによるGoogle
+          APIから受け取った情報の利用と他のアプリへの転送は、限定的な使用に関する要件を含む、<a
+            href="https://developers.google.com/terms/api-services-user-data-policy"
+            >Google API Services User Data Policy</a
+          >に従います。
+        </p>
+        <p>
+          この説明サイト自体には、アクセス解析、広告、Googleログインやカレンダーデータの取得機能はありません。掲載先のサーバーでは、通常のページ配信に伴うIPアドレスなどのアクセスログが記録される場合があります。
+        </p>
+      </section>
+      <section aria-labelledby="delete">
+        <h2 id="delete">連携解除とデータの削除</h2>
+        <p>
+          Lab
+          Webの「カレンダー設定」で「Google連携を解除」を選ぶと、保存先の連携情報と表示対象の設定を削除し、Google側のアクセス権の取り消しを試みます。取り消しに失敗した場合は画面に案内を表示します。
+        </p>
+        <p>
+          Google側のアクセス権は、<a
+            href="https://myaccount.google.com/connections"
+            >Googleアカウントの接続管理</a
+          >からも取り消せます。Google側で取り消した後もLab
+          Webの保存情報が残る場合があるため、Lab
+          Web側でも連携を解除してください。
+        </p>
+        <p>
+          「表示しない」を選んで保存する操作は予定の表示だけを停止し、Google連携は維持します。Googleカレンダーの元の予定は、連携解除によって削除されません。
+        </p>
+        <p>
+          画面から解除できない場合や、バックアップを含む削除については運用者へお問い合わせください。
+        </p>
+      </section>
+      <section aria-labelledby="contact">
+        <h2 id="contact">お問い合わせ・変更</h2>
+        <p>
+          Googleの同意画面に表示されるユーザーサポートメール、または利用時に案内された運用者の連絡先へお問い合わせください。取り扱いを変更する場合は、このページを更新し、必要に応じて利用者へ案内します。
+        </p>
+        <p>制定・最終更新日：2026年10月23日</p>
+      </section>
+    </main>
+    <footer>
+      <p>
+        <a href="/google-oauth/index.html">Lab Webについて</a> ·
+        <a href="/google-oauth/terms.html">利用規約</a>
+      </p>
+    </footer>
+  </body>
+</html>
