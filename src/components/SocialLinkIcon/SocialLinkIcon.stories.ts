@@ -1,5 +1,5 @@
 import SocialLinkIcon from "@/components/SocialLinkIcon";
-import { Meta, StoryObj } from "@storybook/react";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import {
   faGithub,
   faQuora,

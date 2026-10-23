@@ -31,7 +31,7 @@ const storyRouter = createRouter({
   history: createMemoryHistory({ initialEntries: [storyPath] }),
 });
 
-const withRouter: Decorator = (storyFn, _context) => (
+const withRouter: Decorator = storyFn => (
   <StoryContext.Provider value={storyFn}>
     <RouterProvider router={storyRouter} />
   </StoryContext.Provider>

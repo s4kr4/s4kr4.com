@@ -1,5 +1,5 @@
 import P from "@/components/parts/P";
-import { Meta, StoryObj } from "@storybook/react";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta: Meta<typeof P> = {
   title: "components/parts/P",

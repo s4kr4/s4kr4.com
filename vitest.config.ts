@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import { defineConfig } from "vitest/config";
 
 import { storybookTest } from "@storybook/addon-vitest/vitest-plugin";
+import viteConfig from "./vite.config";
 
 const dirname =
   typeof __dirname !== "undefined"
@@ -12,8 +13,12 @@ const dirname =
 
 // More info at: https://storybook.js.org/docs/writing-tests/test-addon
 export default defineConfig({
+  resolve: viteConfig.resolve,
+  optimizeDeps: {
+    include: ["react/jsx-dev-runtime"],
+  },
   test: {
-    workspace: [
+    projects: [
       {
         extends: true,
         plugins: [
@@ -26,7 +31,7 @@ export default defineConfig({
           browser: {
             enabled: true,
             headless: true,
-            name: "chromium",
+            instances: [{ browser: "chromium" }],
             provider: "playwright",
           },
           setupFiles: [".storybook/vitest.setup.ts"],
